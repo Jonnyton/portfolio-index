@@ -26,6 +26,14 @@ Echoes of the Cosmos:
 
 https://github.com/Jonnyton/echoes-of-the-cosmos
 
+Live Workflow wiring:
+
+- universe: `echoes-of-the-cosmos`
+- public-source goal: `dd187997039b`
+- Reddit intake branch: `f8053c7ae22a`
+- canonical branch version: `f8053c7ae22a@aa8ee9e6`
+- source channel: https://www.reddit.com/r/EchoesoftheCosmos/.rss
+
 ## Maintenance Principle
 
 Projects are shaped as public by default unless marked private, but publishing remains gated by scan/review.

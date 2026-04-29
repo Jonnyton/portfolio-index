@@ -9,9 +9,15 @@ projects:
   - slug: echoes-of-the-cosmos
     name: Echoes of the Cosmos
     role: domain-world
-    status: public-draft
+    status: live-public-source-intake
     repo: https://github.com/Jonnyton/echoes-of-the-cosmos
-    summary: Open science-fantasy universe intended for public contribution and Workflow live-state hosting.
+    summary: Open science-fantasy universe wired into Workflow as a live public-source/canon-gate example.
+    workflow:
+      universe_id: echoes-of-the-cosmos
+      goal_id: dd187997039b
+      branch_def_id: f8053c7ae22a
+      canonical_branch_version_id: f8053c7ae22a@aa8ee9e6
+      source_channel: https://www.reddit.com/r/EchoesoftheCosmos/.rss
 
   - slug: fantasy-agent-workflow-lab
     name: Fantasy Agent Workflow Lab

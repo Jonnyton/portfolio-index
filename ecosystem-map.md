@@ -46,12 +46,20 @@ Original public surface:
 - decentralized debate/consensus around canon
 - AI-readable summaries and source material
 
-Future public role:
+Current public role:
 
 - its own public universe repo
 - a clean universe that lives inside Workflow as the current best contribution/live-state path
-- example of how community worldbuilding can happen through both Reddit and Workflow live state
+- first wired example of a public web source feeding a Workflow universe through chatbot/browser + MCP
 - concrete demonstration of community engagement, canon updates, bug/patch-style feedback, and contributor participation
+
+Live Workflow objects:
+
+- universe: `echoes-of-the-cosmos`
+- public-source goal: `dd187997039b`
+- intake branch: `f8053c7ae22a`
+- canonical branch version: `f8053c7ae22a@aa8ee9e6`
+- Reddit source feed: https://www.reddit.com/r/EchoesoftheCosmos/.rss
 
 Important framing:
 
@@ -72,7 +80,7 @@ Portfolio role:
 
 Workflow is the current generalized engine.
 
-It should eventually host Echoes as a live universe and use it as a public example of:
+It now hosts Echoes as a live universe and uses it as a public example of:
 
 - community contribution
 - durable canon/state
@@ -85,10 +93,10 @@ It should eventually host Echoes as a live universe and use it as a public examp
 
 Use this language:
 
-> Echoes of the Cosmos is the open science-fantasy universe that helped motivate the need for Workflow's live-state model. The current plan is to maintain Echoes as its own public universe while using Workflow as the live-state contribution, review, and canon-promotion engine. Reddit remains an import/source channel.
+> Echoes of the Cosmos is the open science-fantasy universe that helped motivate the need for Workflow's live-state model. Echoes remains its own public universe while Workflow provides the live-state contribution, review, and canon-promotion engine. Reddit is the first public import/source channel.
 
 Avoid:
 
 > Echoes already has a large active community.
 
-The accurate claim is that the concept and early surfaces exist, and that the community loop is being consolidated into Workflow.
+The accurate claim is that the concept, canon seed, Reddit source channel, live Workflow universe, and gated intake branch exist. Generated/promoted canon output still depends on a configured daemon/provider run and human review.
