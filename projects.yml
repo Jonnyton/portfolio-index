@@ -1,0 +1,42 @@
+projects:
+  - slug: workflow
+    name: Workflow
+    role: flagship
+    status: active
+    repo: https://github.com/Jonnyton/Workflow
+    summary: General AI workflow engine and live MCP surface.
+
+  - slug: echoes-of-the-cosmos
+    name: Echoes of the Cosmos
+    role: domain-world
+    status: public-draft
+    repo: https://github.com/Jonnyton/echoes-of-the-cosmos
+    summary: Open science-fantasy universe intended for public contribution and Workflow live-state hosting.
+
+  - slug: fantasy-agent-workflow-lab
+    name: Fantasy Agent Workflow Lab
+    role: ancestor
+    status: archived-public-draft
+    repo: https://github.com/Jonnyton/fantasy-agent-workflow-lab
+    summary: Archived Fantasy Writer / Fantasy Author lineage that led to Workflow.
+
+  - slug: agent-workspace-seed
+    name: Agent Workspace Seed
+    role: supporting-tool
+    status: public-draft
+    repo: https://github.com/Jonnyton/agent-workspace-seed
+    summary: Reusable scaffold for multi-agent coding projects.
+
+  - slug: hex-strategy-lab
+    name: Hex Strategy Lab
+    role: product-iteration
+    status: archived-public-draft
+    repo: https://github.com/Jonnyton/hex-strategy-lab
+    summary: Physical-to-digital hex strategy game lineage that fed Echoes and the broader world-system work.
+
+  - slug: recursive-science-fantasy
+    name: Recursive Science Fantasy
+    role: research-bridge
+    status: public-existing
+    repo: https://github.com/Jonnyton/Recursive-Science-Fantasy
+    summary: Early autoresearch-inspired writing-loop experiment.
